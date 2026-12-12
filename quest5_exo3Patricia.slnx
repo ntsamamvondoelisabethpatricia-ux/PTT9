@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="quest5_exo3Patricia/quest5_exo3Patricia.vcxproj" />
+</Solution>
